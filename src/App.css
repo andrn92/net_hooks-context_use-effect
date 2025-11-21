@@ -1,0 +1,83 @@
+:root {
+  max-width: 1280px;
+  margin-right: auto;
+  margin-left: auto;
+  padding-left: 30px;
+
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  color: #696d70;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+p {
+  word-break: normal;
+}
+
+li {
+  list-style-type: none;
+}
+
+ul {
+  padding: 0;
+}
+
+.list-widget {
+  display: flex;
+  font-size: 17px;
+}
+
+.list-container {
+  display: flex;
+  flex-direction: column;
+  margin-right: 40px;
+  border: 1px solid #bdc4cb56;
+  border-radius: 4px;
+}
+
+.list-item {
+  width: 300px;
+  padding: 0 20px;
+  border: 1px solid #bdc4cb56;
+  background-color: rgba(220, 245, 231, 0.245);
+  cursor: pointer;
+}
+
+.list-item:hover {
+  background-color: rgba(18, 175, 214, 0.695);
+  color: aliceblue;
+}
+
+.loading {
+  padding: 0 8px 0 10px;
+}
+
+.details-container {
+  width: 18rem;
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  margin-top: 16px;
+  border: 2px solid #bdc4cb56;
+  border-radius: 4px;
+  background-color: rgba(220, 245, 231, 0.245);
+}
+
+.ditails-content_name {
+  padding: 10px 20px 30px;
+  font-size: 22px;
+}
+
+.ditails-content_avatar {
+  width: calc(100% + 2px) ;
+  margin: -1px;
+  border-radius: 4px 4px 0 0;
+  word-break: normal;
+}
+
+.details-content_item {
+  margin: -1px;
+  padding: 10px 20px 15px;
+  border: 1px solid #dbe1e790;
+  word-break: normal;
+}
